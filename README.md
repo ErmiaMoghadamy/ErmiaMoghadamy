@@ -1,7 +1,7 @@
 # 💫 About Me:
 I'm Ermia M. (Codev)<br>Software Engineer | Graphics Programmer | Instructor <br/> SUT Student.
-- 🔭 I’m currently working on Computer Graphics, Formal Engineering, Low-Level Development
-- 🌱 I’m currently learning Graphcics Programming, ML Engineering
+- 🔭 I’m currently working on Computer Graphics, Low-Level Development
+- 🌱 I’m currently learning Graphcics Programming, Formal Methods
 - 📫 How to reach me: ermia.arc@gmail.com
 
 
